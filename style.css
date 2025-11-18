@@ -1,0 +1,45 @@
+---------- Forwarded message ---------
+body{
+ text-align:center;
+ font-family: arial sans-serif;
+ background-color: #FFC0CB;
+}
+h1{
+  margin-top: 20px;
+}
+#semaforo{
+    width: 100px;
+    background-color: #222;
+    padding: 20px;
+    margin: 0 auto 20px auto;
+    border-radius: 20px
+}
+.luz{
+    width: 60px;
+    height: 60px;
+    margin: 15px auto;
+    border-radius: 50%;
+    background-color: #444;
+    transition: background-color 0.3s;
+}
+
+#botoes button{
+  margin: 5px;
+  padding: 10px 20px;
+  border:none;
+  border-radius: 10px;
+  cursor:pointer;
+  font-size: 16px;
+}
+/* cor do botão*/
+#btnRoxa {background-color: #800080 ;}
+#btnRosa {background-color:#FFC0CB ;}
+#btnAzul {background-color:#0000FF;} 
+#btnAuto {background-color:#ccc ;}
+#btnParar {background-color:#0000FF;}
+
+/* estilo das luzes acesas*/
+
+.acesa.ROSA {background-color: purple;}
+.acesa.ROXO {background-color: pink;}
+.acesa.AZUL {background-color: blue;}
